@@ -7,7 +7,7 @@ name: Docker
 
 on:
   push:
-    branches: [ deve ]
+    branches: [ deve, rocker-base-image ]
     # tags as releases.
     #tags: [ '*-neon-*' ]
   pull_request:
