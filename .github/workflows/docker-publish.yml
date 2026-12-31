@@ -7,11 +7,9 @@ name: Docker
 
 on:
   push:
-    branches: [ deve, rocker-base-image ]
-    # tags as releases.
-    #tags: [ '*-neon-*' ]
-  pull_request:
-    branches: [ dev-test ]
+    branches: [ deve, main ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
 
 env:
   # Use github and google registries
